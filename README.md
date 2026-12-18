@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# 📦 SISTEMA DE ALMOXARIFADO
+#  SISTEMA DE ALMOXARIFADO
 
 ### IFPI — CAMPUS PEDRO II
 
@@ -17,13 +17,13 @@
 
 ---
 
-# 📋 SOBRE O PROJETO
+#  SOBRE O PROJETO
 
 Sistema web desenvolvido utilizando **Python, Django e SQLite**, destinado ao controle de estoque e ao gerenciamento de materiais do almoxarifado do IFPI — Campus Pedro II.
 
 A plataforma permite realizar o controle de produtos, solicitações de materiais, aprovação de pedidos e registro de entregas, oferecendo uma organização mais eficiente dos processos do almoxarifado.
 
-## 👥 INTEGRANTES
+##  INTEGRANTES
 
 - **Ana Luiza Sena Meneses**
 - **Auriléia de Oliveira Pereira**
@@ -33,7 +33,7 @@ A plataforma permite realizar o controle de produtos, solicitações de materiai
 
 ---
 
-# 🛠️ TECNOLOGIAS UTILIZADAS
+#  TECNOLOGIAS UTILIZADAS
 
 | Tecnologia | Descrição |
 |:---:|:---|
@@ -44,7 +44,7 @@ A plataforma permite realizar o controle de produtos, solicitações de materiai
 
 ---
 
-# 🚀 INSTALAÇÃO E EXECUÇÃO
+#  INSTALAÇÃO E EXECUÇÃO
 
 Siga os passos abaixo para configurar o ambiente e executar o sistema localmente.
 
@@ -98,7 +98,7 @@ Após iniciar o servidor, acesse:
 
 ---
 
-# 🔐 CONTAS FICTÍCIAS PARA DEMONSTRAÇÃO
+#  CONTAS FICTÍCIAS PARA DEMONSTRAÇÃO
 
 Ao executar o comando `python manage.py seed`, os seguintes usuários são criados automaticamente para testar os diferentes perfis de acesso do sistema.
 
@@ -118,7 +118,7 @@ python manage.py createsuperuser
 
 ---
 
-# 🧪 COMO REPRODUZIR OS TESTES
+#  COMO REPRODUZIR OS TESTES
 
 Para executar a suíte de testes automatizados do Django e validar as regras de negócio do sistema, utilize o comando abaixo no terminal, com o ambiente virtual ativado:
 
@@ -128,7 +128,7 @@ python manage.py test
 
 ---
 
-# 📝 ROTEIRO DE TESTES MANUAIS
+#  ROTEIRO DE TESTES MANUAIS
 
 ## Fluxo de demonstração do sistema
 
@@ -162,7 +162,7 @@ python manage.py test
 
 ---
 
-# 📌 OBSERVAÇÕES IMPORTANTES PARA A ENTREGA
+#  OBSERVAÇÕES IMPORTANTES PARA A ENTREGA
 
 ## 1. MIGRAÇÕES NO REPOSITÓRIO
 
@@ -204,7 +204,7 @@ git push
 
 <div align="center">
 
-# 💻 IFPI — CAMPUS PEDRO II
+#  IFPI — CAMPUS PEDRO II
 
 **Projeto acadêmico | Técnico em Informática**
 
